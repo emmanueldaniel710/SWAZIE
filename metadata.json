@@ -1,0 +1,8 @@
+{
+  "name": "Swazie Beauty",
+  "description": "Premium skincare for African skin. Shop luxurious serums, moisturisers, and cleansers with real-time order tracking and personalized glow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
